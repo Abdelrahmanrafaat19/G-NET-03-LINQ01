@@ -7,6 +7,7 @@ namespace G_NET_03_LINQ01
         static void Main(string[] args)
         {
             var productList = Source.ProductList;
+            //
             #region Assignment 1
             #region Question 1
 
